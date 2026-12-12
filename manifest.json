@@ -1,0 +1,24 @@
+
+{
+  "name": "AIR ROUTE FLIGHT",
+  "short_name": "AIR ROUTE",
+  "description": "스마트 여행 날씨 및 미세먼지 가이드",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef5f8",
+  "theme_color": "#168b91",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
