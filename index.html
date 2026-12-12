@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <title>Untitled</title>
     <link rel="stylesheet" href="./style.css">
-
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#168b91">
   </head>
     
   <body>
@@ -79,6 +80,15 @@
   </div>
 
   <script src="script.js"></script>
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("AIR ROUTE 앱 준비 완료!"))
+      .catch((error) => console.error("앱 설정 오류:", error));
+  });
+}
+</script>
 </body>
 </html>
     <script  src="./script.js"></script>
