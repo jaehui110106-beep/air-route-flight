@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIR ROUTE FLIGHT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>✈️ AIR ROUTE FLIGHT</h1>
+      <p>날씨와 공기질을 확인하는 스마트 여행 가이드</p>
+    </header>
+
+    <main>
+      <section class="panel welcome">
+        <h2>어디로 여행을 떠나나요?</h2>
+        <p>출발지와 목적지를 입력하면 여행지 정보를 확인할 수 있어요.</p>
+        <div class="search-area">
+          <input id="departure" placeholder="출발지 입력 (예: 서울)">
+          <input id="destination" placeholder="목적지 입력 (예: 부산)">
+          <button id="startBtn">여행 정보 확인</button>
+        </div>
+        <p id="result">여행지를 입력해 주세요.</p>
+      </section>
+
+      <section class="panel">
+        <h2>🌦️ 여행지 날씨</h2>
+        <p id="weatherLocation">여행지를 검색해 주세요.</p>
+        <div id="weatherInfo">날씨 정보를 기다리는 중...</div>
+        <div id="weatherDetails"></div>
+      </section>
+
+      <section class="panel">
+        <h2>📅 7일 날씨 예보</h2>
+        <div id="weatherForecast">날씨 예보가 여기에 표시됩니다.</div>
+      </section>
+
+      <section class="panel">
+        <h2>🌫️ 미세먼지 정보</h2>
+        <p>여행지의 대기질 예측 정보입니다.</p>
+        <div id="airQualityInfo">미세먼지 정보를 기다리는 중...</div>
+        <p class="notice">※ 모델 기반 예측값이며, 현장 측정값과 다를 수 있습니다.</p>
+      </section>
+
+      <section class="panel">
+        <h2>📍 내 위치 확인</h2>
+        <button id="gpsBtn">현재 위치로 확인</button>
+        <p id="location">아직 위치를 확인하지 않았어요.</p>
+      </section>
+
+      <section class="panel">
+        <h2>🗺️ 여행지 지도</h2>
+        <div id="map">여행지를 검색하면 지도가 표시됩니다.</div>
+      </section>
+
+      <section class="panel">
+        <h2>🧳 여행 가이드</h2>
+        <div id="travelGuide">여행 정보를 확인하면 추천 안내가 표시됩니다.</div>
+      </section>
+    </main>
+
+    <footer>
+      <p> AIR ROUTE FLIGHT | Weather & Air Quality by Open-Meteo</p>
+      <p><a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo 데이터 출처</a></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
